@@ -18,82 +18,81 @@ img {
 
 /* Add your styles below */
 
-header{
+header {
   background-color: black;
   border-bottom: 0.5px solid #f5f5f5;
   padding: 10px;
 }
 
 header .logo img {
-  width: 100px; 
+  width: 100px;
   height: auto;
 }
 
-.header-nav{
+.header-nav {
   display: flex;
   align-items: center;
 }
 
-.header-nav ul{
+.header-nav ul {
   display: flex;
   gap: 15px;
   margin-left: auto;
 }
 
-.header-nav ul a{
-color: white;
-text-decoration: none;
+.header-nav ul a {
+  color: white;
+  text-decoration: none;
 }
 
-.header-nav ul a:hover{
-text-decoration: underline;
+.header-nav ul a:hover {
+  text-decoration: underline;
 }
 
 .profile-pic {
-  width: 300px;        
+  width: 300px;
 }
 
 .profile-pic img {
   width: 300px;
-  height: 300px;      
+  height: 300px;
   object-fit: cover;
   border-radius: 50%;
 }
 
 .Profile {
   display: flex;
-  align-items: center; 
-  gap: 40px;       
+  align-items: center;
+  gap: 40px;
   margin-top: 40px;
   justify-content: center;
   color: white;
-  Font-family: Arial, sans-serif;
-
+  font-family: Arial, sans-serif;
 }
 
-.profile-info{
+.profile-info {
   max-width: 500px;
 }
 
-.post-info{
+.post-info {
   display: flex;
   gap: 10px;
-  margin-top: 10px ;
-}
-
-.post-info a{
-  font-weight: bold;
-}
-
-.bio{
   margin-top: 10px;
 }
 
-body{
+.post-info a {
+  font-weight: bold;
+}
+
+.bio {
+  margin-top: 10px;
+}
+
+body {
   background-color: black;
 }
 
-.post-image{
+.post-image {
   display: grid;
   grid-template-columns: 1fr;
   gap: 20px;
@@ -101,26 +100,23 @@ body{
   padding: 0 40px;
 }
 
-.post-image img{
+.post-image img {
   width: 100%;
   height: auto;
 }
 
-.post-image figcaption{
+.post-image figcaption {
   color: white;
 }
 
-@media (min-width: 768px){
-  .post-image{
+@media (min-width: 768px) {
+  .post-image {
     grid-template-columns: repeat(2, 1fr);
   }
 }
 
-@media (min-width: 992px){
-  .post-image{
+@media (min-width: 992px) {
+  .post-image {
     grid-template-columns: repeat(3, 1fr);
   }
 }
-
-
-
